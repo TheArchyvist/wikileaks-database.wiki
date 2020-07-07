@@ -1,10 +1,20 @@
 # About
-**Release Date** : July 26, 2007
+| **Release Date** | July 26, 2007 |
+| --- | --- |
+| **Summary** | All US army managed (including Marines and others) military equipment in Afghanistan ("Operation Enduring Freedom") as recorded by US battle planning systems. The list is broken down by Military Unit. 184 pages at 50 lines per page. |
+| Archive Website | https://elnarutoe.github.io/Afghanistan-OEF-Property-List/ |
+| Notes | Below is the complete information extracted from the Afghanistan OEF Property List. |
 
-**Summary:** All US army managed (including Marines and others) military equipment in Afghanistan ("Operation Enduring Freedom") as recorded by US battle planning systems. The list is broken down by Military Unit. 184 pages at 50 lines per page.
+# Other Files
+These files included the same names that were included with the 
+| File Name | Notes |
+|---|---|
+| [Afghanistan_OEF_Property_List.html](https://github.com/elnarutoe/wikileaks-database/blob/master/Wikileaks%20Database%202020/Afghanistan_OEF_Property_List/other%20files/Afghanistan_OEF_Property_List.html) | Contains the entire list of Afghanistan OEF Property List. |
+| [Afghanistan_OEF_Property_List-extended.html](https://github.com/elnarutoe/wikileaks-database/blob/master/Wikileaks%20Database%202020/Afghanistan_OEF_Property_List/other%20files/Afghanistan_OEF_Property_List-extended.html) | Contains the entire list of Afghanistan OEF Property List including more detailed notes on each property. |
+| [Torrent Download](https://github.com/elnarutoe/wikileaks-database/blob/master/Wikileaks%20Database%202020/Afghanistan_OEF_Property_List/other%20files/Afghanistan%20OEF%20Property%20List.torrent)| |
+| [Afghanistan OEF Property List Magnet Link.txt](https://github.com/elnarutoe/wikileaks-database/blob/master/Wikileaks%20Database%202020/Afghanistan_OEF_Property_List/other%20files/Afghanistan%20OEF%20Property%20List%20Magnet%20Link.txt) | Contains the magnet torrent link hosted on Wikileaks. Copy and past this into your preferred torrent downloaded, and store this file. |
 
-Below is the complete information extracted from the Afghanistan OEF Property List.
-
+*** 
 # FB5806
 ## [US Military Equipment In Afghanistan (2007): ](https://secure.wikileaks.org/wiki/US%20Military%20Equipment%20In%20Afghanistan%20(2007)) 755 EMSG/AEG EOD (FB5806)
 
