@@ -2,7 +2,7 @@
 | **Release Date** | July 26, 2007 |
 | --- | --- |
 | **Summary** | All US army managed (including Marines and others) military equipment in Afghanistan ("Operation Enduring Freedom") as recorded by US battle planning systems. The list is broken down by Military Unit. 184 pages at 50 lines per page. |
-| Archive Website | |
+| Archive Website | https://elnarutoe.github.io/Afghanistan-OEF-Property-List/ |
 | Notes | Below is the complete information extracted from the Afghanistan OEF Property List. |
 
 # Other Files
