@@ -15,7 +15,7 @@ These files included the same names that were included with the Wikileaks databa
 | [Afghanistan OEF Property List Magnet Link.txt](https://github.com/elnarutoe/wikileaks-database/blob/master/Wikileaks%20Database%202020/Afghanistan_OEF_Property_List/other%20files/Afghanistan%20OEF%20Property%20List%20Magnet%20Link.txt) | Contains the magnet torrent link hosted on Wikileaks. Copy and past this into your preferred torrent downloaded, and store this file. |
 
 *** 
-# FB5806
+# Preview of what to Expect (FB5806)
 ## [US Military Equipment In Afghanistan (2007): ](https://secure.wikileaks.org/wiki/US%20Military%20Equipment%20In%20Afghanistan%20(2007)) 755 EMSG/AEG EOD (FB5806)
 
 | LIN | NSN | ITEM NAME | PBIC | Type | DND | OH Qty |
