@@ -1,8 +1,41 @@
-Welcome to the wikileaks-database wiki, a means of archiving the files that were leaked on Wikileaks as a backup. These are downloaded to the best of my abilities to try and collect the wiki pages, html files, and other sorts of files, pdfs, whatever I might find within the documents.
+# Preface
+Welcome to the The Wikileaks Database Backup Project wiki, a means of archiving the files that were leaked on Wikileaks as a backup. These are downloaded to the best of my abilities using the [Wikileaks torrent file](https://file.wikileaks.org/file.torrent). The reason that I am backing this up has mainly to do with everything that has been going on in the media (as of July 07, 2020) with all the Jefferey Epistien and Ghislaine Maxwell jazz going on. I only hope to be able to be helpful with providing this simple archive.
+
+Please note that this is a work in progress and I will continue to update as much as I can. I am only one person. The files are currently being uploaded, but the wiki pages might take longer to get up and running. In the meantime, you may go unto the [ < code >](https://github.com/TheArchyvist/wikileaks-database) tab and browse the [Wikileaks Database 2020](https://github.com/TheArchyvist/wikileaks-database/tree/master/Wikileaks%20Database%202020) directory.
+
+***
 
 # Table of Contents
-| Link | Summary |
-|---|---|
-| [Afghanistan OEF Property List](https://github.com/elnarutoe/wikileaks-database/wiki/Afghanistan-OEF-Property-List) | All US army managed (including Marines and others) military equipment in Afghanistan ("Operation Enduring Freedom") as recorded by US battle planning systems. The list is broken down by Military Unit. 184 pages at 50 lines per page. |
-| [Aryan Nation 2009](https://github.com/elnarutoe/wikileaks-database/wiki/Aryan-Nation-Email-Leaks,-October-2009) | The Aryan Nations are US based white-nationalist neo-nazi group. This archive presents 350 messages from the private email account "aryannationspa@hotmail.com". |
-| [Bank Julius Baer: The Baer essentials part 1](https://github.com/elnarutoe/wikileaks-database/wiki/Bank-Julius-Baer:-The-Baer-Essentials-part-1) | N/A |
+| Name | Amount of Files | Size |
+| --- | --- | --- |
+| Wikileaks Audio Database | 23 | 510 MB |
+| Wikileaks Compressed Archive Files Database | 308 | 4.03 GB |
+| Wikileaks HTML Database | 11 | 8.68 MB |
+| Wikileaks Microsoft Office Files Database | 49 | 78.5 MB |
+| Wikileaks Other Files Database | 29 | 563 MB |
+| Wikileaks PDF Database | 1,267 | 3.22 GB |
+| Wikileaks Photo Database | 48 | 20.MB |
+| Wikileaks Text Documents Database | 82 | 37.8 MB |
+
+# Wikileaks Audio Database
+
+
+# Wikileaks Compressed Archive Files Database
+
+
+# Wikileaks HTML Database
+
+
+# Wikileaks Microsoft Office Files Database
+
+
+# Wikileaks Other Files Database
+
+
+# Wikileaks PDF Database
+
+
+# Wikileaks Photo Database
+
+
+# Wikileaks Text Documents Database
