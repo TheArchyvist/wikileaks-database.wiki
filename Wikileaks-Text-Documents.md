@@ -4,7 +4,7 @@ These are the files that came inside of main directory of the Wikileaks Database
 # Table of Contents
 | Column 1 | Column 2 | Column 3 | Column 4 | Column 5 |
 | --- | --- | --- | --- | --- |
-| acma-abortion-takedown-2009.txt |
+| [acma-abortion-takedown-2009.txt](https://github.com/TheArchyvist/wikileaks-database/wiki/Wikileaks-Text-Documents#acma-abortion-takedown-2009txt) |
 | acma-secret-blacklist-11-mar-2009.txt |
 | acma-secret-blacklist-18-mar-2009.txt |
 | acma-secret-blacklist-aug-2008.txt |
