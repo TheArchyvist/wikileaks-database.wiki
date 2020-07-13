@@ -15,27 +15,4 @@ Please note that this is a work in progress and I will continue to update as muc
 | Wikileaks Other Files Database | 29 | 563 MB |
 | Wikileaks PDF Database | 1,267 | 3.22 GB |
 | Wikileaks Photo Database | 48 | 20.MB |
-| Wikileaks Text Documents Database | 82 | 37.8 MB |
-
-# Wikileaks Audio Database
-
-
-# Wikileaks Compressed Archive Files Database
-
-
-# Wikileaks HTML Database
-
-
-# Wikileaks Microsoft Office Files Database
-
-
-# Wikileaks Other Files Database
-
-
-# Wikileaks PDF Database
-
-
-# Wikileaks Photo Database
-
-
-# Wikileaks Text Documents Database
+| [Wikileaks Text Document Database](https://github.com/TheArchyvist/wikileaks-database/wiki/Wikileaks-Text-Documents) | 82 | 37.8 MB |
