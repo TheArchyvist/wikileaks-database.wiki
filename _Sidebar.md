@@ -12,6 +12,6 @@ Wikileaks Other Files Database
 
 Wikileaks PDF Database
 
-Wikileaks Photo Database
+[Wikileaks Photo Database](https://github.com/TheArchyvist/wikileaks-database/wiki/Wikileaks-Photo-Database)
 
 [Wikileaks Text Documents Database](https://github.com/TheArchyvist/wikileaks-database/wiki/Wikileaks-Text-Documents)
